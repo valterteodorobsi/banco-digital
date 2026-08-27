@@ -1,0 +1,17 @@
+{ 
+  "_comment": "WireMock-equivalent stub JSON — Cenário: APPROVED",
+  "_slide": "Slide 8 — Virtualização de Serviços / Slide 14 — Lab WireMock",
+  "request": {
+    "method": "POST",
+    "url": "/payments"
+  },
+  "response": {
+    "status": 200,
+    "headers": { "Content-Type": "application/json" },
+    "jsonBody": {
+      "transactionId": "ext-abc-123",
+      "status": "APPROVED",
+      "message": "Transaction approved"
+    }
+  }
+}

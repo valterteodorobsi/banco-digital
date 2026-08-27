@@ -1,0 +1,14 @@
+{ 
+  "_comment": "Contract Breaking Change — provider muda 'status' para 'paymentStatus'",
+  "_slide": "Slide 6-7 — Consumer-Driven Contract Testing",
+  "_exercicio": "O consumer espera 'status'. O provider agora envia 'paymentStatus'. O contrato deve FALHAR.",
+  "request": { "method": "POST", "url": "/payments" },
+  "response": {
+    "status": 200,
+    "jsonBody": {
+      "transactionId": "ext-xyz-999",
+      "paymentStatus": "APPROVED",
+      "_note": "CAMPO ERRADO: consumer espera 'status', provider enviou 'paymentStatus'"
+    }
+  }
+}

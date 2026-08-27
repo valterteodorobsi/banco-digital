@@ -1,0 +1,18 @@
+{ 
+  "_comment": "WireMock-equivalent stub JSON — Cenário: DECLINED",
+  "_slide": "Slide 9 — Desafio: Dependência Indisponível",
+  "request": {
+    "method": "POST",
+    "url": "/payments",
+    "headers": { "X-Stub-Scenario": { "equalTo": "DECLINED" } }
+  },
+  "response": {
+    "status": 402,
+    "headers": { "Content-Type": "application/json" },
+    "jsonBody": {
+      "status": "DECLINED",
+      "reason": "INSUFFICIENT_FUNDS",
+      "message": "Transaction declined by bank"
+    }
+  }
+}

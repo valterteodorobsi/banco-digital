@@ -1,0 +1,6 @@
+{ 
+  "_comment": "WireMock-equivalent stub — TIMEOUT: banco não responde",
+  "_slide": "Slide 9 + Slide 12 — Testando Falhas",
+  "request": { "method": "POST", "url": "/payments" },
+  "response": { "fixedDelayMilliseconds": 30000, "status": 504, "jsonBody": { "error": "Gateway Timeout" } }
+}
